@@ -18,6 +18,7 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import xyz.myeoru.composeplayground.navigation.Screen
 import xyz.myeoru.composeplayground.ui.experiments.debounce.DebounceScreen
+import xyz.myeoru.composeplayground.ui.experiments.room.RoomStressScreen
 import xyz.myeoru.composeplayground.ui.home.HomeScreen
 import xyz.myeoru.composeplayground.ui.theme.ComposePlaygroundTheme
 
@@ -48,7 +49,7 @@ class MainActivity : ComponentActivity() {
                         DebounceScreen()
                     }
                     composable<Screen.RoomStressTest> {
-                        PlaceholderScreen("Room DB 스트레스 테스트 준비 중 🚧")
+                        RoomStressScreen()
                     }
                     composable<Screen.SideEffectTest> {
                         PlaceholderScreen("SideEffect 테스트 준비 중 🚧")
